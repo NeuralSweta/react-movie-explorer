@@ -1,0 +1,32 @@
+// basic info of App.jsx file
+
+import './App.css'
+
+function App() {
+// here App is a functional component that returns a JSX element (div), (can only return 1 element) 
+// in case of multiple elements, we can wrap them in a div or use React fragments (<> </>)(empty html tags).
+  return (
+    <>
+   {/* <div>
+    <p>Hello world!</p>
+   </div>
+   <div>
+    <p>Welcome to the Movie Recommender!</p>
+   </div>
+    <Text/> {/* using the Text component here, which is defined below */}
+    {/* <Text display="Hello Everyone!"/> */}
+    {/* this is a prop passed to text component, which is a way to pass data from parent to child component. */}
+    {/*<Text display= "This is Sweta Jha"></Text> */}
+   </>
+  );
+}
+
+function Text({display}){
+  return(
+    <div>
+      <p>{display}</p>
+    </div>
+  )
+}
+
+export default App
